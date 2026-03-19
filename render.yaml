@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: blog-api
+    runtime: docker
+    rootDir: Blog_api
+    plan: free
+    autoDeploy: true
